@@ -33,4 +33,24 @@
 
 ## Functional Requirements
 
-1. 
+1. user can login and register
+2. user can browse items
+3. user can add items to cart
+4. user can make payments
+5. user can make orders
+6. user can give feedback
+7. admin can add items
+8. admin can remove items
+9. admin can update items
+10. admin can view orders
+12. admin can view feedback
+13. manager can view orders
+14. manager can update orders
+15. manager can view feedback
+16. delivery boy can view orders
+17. delivery boy can update orders
+19.DELIVERY BOY CAN UPDATE DELIVERY STATUS
+20. DELIVERY BOY CAN VIEW DELIVERY STATUS
+21. DELIVERY BOY CAN VIEW CUSTOMER DETAILS
+22.delivery boy can view customer feedback
+23
